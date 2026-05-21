@@ -1,0 +1,10 @@
+{
+	"id": "file-sorter",
+	"name": "File Sorter",
+	"version": "0.1.0",
+	"minAppVersion": "1.0.0",
+	"description": "Auto-sort files into folders by filename or content matching rules, organized as rulesets.",
+	"author": "vlwkaos",
+	"authorUrl": "",
+	"isDesktopOnly": false
+}

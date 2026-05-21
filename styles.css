@@ -1,0 +1,48 @@
+/* File Sorter — settings UI */
+
+.file-sorter-ruleset {
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 8px;
+	padding: 0 12px 8px;
+	margin-bottom: 16px;
+	background: var(--background-secondary);
+}
+
+.file-sorter-ruleset-disabled {
+	opacity: 0.55;
+}
+
+.file-sorter-rule {
+	border-left: 3px solid var(--background-modifier-border);
+	padding-left: 12px;
+	margin: 8px 0 8px 4px;
+}
+
+.file-sorter-rule-disabled {
+	opacity: 0.55;
+}
+
+.file-sorter-rule-title {
+	font-weight: var(--font-semibold);
+	margin: 6px 0 2px;
+}
+
+.file-sorter-pattern-invalid {
+	border-color: var(--text-error) !important;
+}
+
+.file-sorter-regex-error {
+	color: var(--text-error);
+	font-size: var(--font-ui-smaller);
+	margin: 0 0 6px 12px;
+}
+
+.file-sorter-empty {
+	color: var(--text-muted);
+	font-style: italic;
+	margin: 8px 0;
+}
+
+.file-sorter-section-add {
+	margin: 4px 0 20px;
+}

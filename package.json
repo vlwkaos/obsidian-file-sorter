@@ -1,0 +1,21 @@
+{
+	"name": "obsidian-file-sorter",
+	"version": "0.1.0",
+	"description": "Auto-sort files into folders by filename or content matching rules, organized as rulesets.",
+	"main": "main.js",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+		"link": "node scripts/link-to-vault.js",
+		"setup": "node scripts/setup.js"
+	},
+	"license": "MIT",
+	"devDependencies": {
+		"@types/node": "20.19.33",
+		"builtin-modules": "3.3.0",
+		"esbuild": "0.21.5",
+		"obsidian": "1.12.3",
+		"tslib": "2.6.0",
+		"typescript": "5.0.4"
+	}
+}
