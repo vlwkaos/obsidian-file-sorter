@@ -8,7 +8,6 @@ export type MatchType = 'literal' | 'regex';
 
 /** A single match-and-move instruction. */
 export interface Rule {
-	id: string;
 	name: string;
 	enabled: boolean;
 	matchTarget: MatchTarget;
@@ -24,7 +23,6 @@ export interface Rule {
 
 /** A named, toggleable group of rules evaluated in order. */
 export interface Ruleset {
-	id: string;
 	name: string;
 	enabled: boolean;
 	rules: Rule[];
@@ -50,17 +48,8 @@ export const DEFAULT_SETTINGS: FileSorterSettings = {
 	showNotice: true,
 };
 
-// Monotonic counter keeps ids unique even within the same millisecond.
-let idCounter = 0;
-
-function uid(prefix: string): string {
-	idCounter += 1;
-	return `${prefix}-${Date.now().toString(36)}-${idCounter.toString(36)}`;
-}
-
 export function newRule(): Rule {
 	return {
-		id: uid('rule'),
 		name: 'New rule',
 		enabled: true,
 		matchTarget: 'filename',
@@ -74,7 +63,6 @@ export function newRule(): Rule {
 
 export function newRuleset(): Ruleset {
 	return {
-		id: uid('ruleset'),
 		name: 'New ruleset',
 		enabled: true,
 		rules: [],
